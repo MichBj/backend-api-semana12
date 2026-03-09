@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json.schemastore.org/tsconfig",
+  "compilerOptions": {
+    "target": "ES2022",                  // Versión de JS emitida (puedes usar ES2020 si quieres más compatibilidad)
+    "module": "commonjs",                // Sistema de módulos de Node clásico
+    "rootDir": "./src",                  // Carpeta donde pondrás tu código fuente
+    "outDir": "./dist",                  // Carpeta donde irá el JS compilado (para producción)
+    "esModuleInterop": true,             // Permite importar express como import express from 'express'
+    "forceConsistentCasingInFileNames": true,
+    "strict": true,                      // Activa chequeos estrictos (muy recomendado)
+    "skipLibCheck": true,                // Salta chequeo de tipos en node_modules (acelera)
+    "sourceMap": true,                   // Genera mapas para debugging
+    "moduleResolution": "node"           // Resolución de módulos estilo Node.js
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "dist"]
+}
